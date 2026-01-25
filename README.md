@@ -37,7 +37,7 @@ This repository contains the source code for my **personal portfolio website**, 
 
 ## Live Portfolio
 
-https://stalwart-bublanina-07a4f6.netlify.app/
+https://prakratipawarportfolio.vercel.app/
 
 ---
 
