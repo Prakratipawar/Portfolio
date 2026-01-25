@@ -1,0 +1,14 @@
+#footer {
+  padding: 60px 0 50px;
+  text-align: center;
+}
+
+.footer {
+  color: var(--slate);
+  font-family: var(--font-mono);
+  font-size: var(--fz-xs);
+}
+
+.footer-text {
+  margin-bottom: 10px;
+}

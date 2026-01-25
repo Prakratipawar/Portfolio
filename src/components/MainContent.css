@@ -1,0 +1,39 @@
+.main-content {
+  margin-left: 40vw;
+  min-height: 100vh;
+  background-color: var(--navy);
+  width: 60vw;
+  overflow-y: auto; /* Enable scrolling for main content */
+}
+
+.content-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 50px; /* Changed from 100px to 50px */
+}
+
+/* Add scroll margin to handle hash navigation */
+section {
+  scroll-margin-top: 30px; /* Adjust as needed */
+}
+@media (max-width: 1080px) {
+  .main-content {
+    margin-left: 35vw;
+    width: 65vw;
+  }
+  
+  .content-container {
+    padding: 40px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+  
+  .content-container {
+    padding: 30px 25px;
+  }
+}

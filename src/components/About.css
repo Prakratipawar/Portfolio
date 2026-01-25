@@ -1,0 +1,21 @@
+#about {
+  margin-bottom: 40px;
+  padding: 40px 0;
+}
+
+.about-content {
+  color: var(--slate);
+  font-size: var(--fz-md);
+  line-height: 1.6;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  #about{
+    padding:30px 0;
+    margin-bottom: 30px;
+  }
+}
