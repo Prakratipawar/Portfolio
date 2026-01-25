@@ -1,6 +1,6 @@
 import Sidebar from "./components/Sidebar";
 import MainContent from "./components/MainContent";
-import "./app.css";
+import "./App.css";
 
 function App() {
   return (
