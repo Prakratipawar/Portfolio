@@ -1,4 +1,3 @@
-/* app.css */
 /* Reset and base styles are in index.css */
 
 .portfolio-container {
@@ -6,6 +5,12 @@
   min-height: 100vh;
 }
 
+/* Mobile: Stack sidebar and main content vertically */
+@media (max-width: 768px) {
+  .portfolio-container {
+    flex-direction: column;
+  }
+}
 
 /* Scrollbar */
 ::-webkit-scrollbar {

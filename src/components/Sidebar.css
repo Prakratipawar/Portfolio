@@ -5,12 +5,12 @@
   width: 40vw; /* Changed from 300px to 40vw */
   height: 100vh;
   background-color: var(--navy);
-  padding:60px 50px;
+  padding: 60px 50px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   z-index: 10;
-  overflow-y:hidden; /* Added for scrolling if content is too long */
+  overflow-y: hidden; /* Added for scrolling if content is too long */
 }
 
 .sidebar-container {
@@ -33,7 +33,6 @@
   line-height: 1.3;
 }
 
-
 .profile-tagline {
   color: var(--slate);
   font-size: var(--fz-md);
@@ -42,7 +41,7 @@
 }
 
 .sidebar-nav {
-   margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .nav-list {
@@ -76,7 +75,6 @@
   transition: var(--transition);
 }
 
-
 .nav-link:hover {
   color: var(--green);
   transform: translateX(5px);
@@ -85,10 +83,12 @@
 .nav-link:hover .nav-text {
   transform: translateX(3px);
 }
+
 .nav-link:hover::before {
   width: 50px;
   background-color: var(--green);
 }
+
 .nav-number {
   color: var(--green);
   margin-right: 8px;
@@ -99,7 +99,6 @@
   padding-top: 50px;
   border-top: 1px solid var(--lightest-navy);
 }
-
 
 .resume-button {
   display: inline-block;
@@ -157,19 +156,8 @@
   margin-top: 30px;
   text-align: left; /* Align button to left */
 }
- 
 
-/* Mobile adjustments */
-@media (max-width: 768px) {
-  .social-links {
-    justify-content: flex-start;
-    margin-top: 30px;
-  }
-  
-  .sidebar-resume {
-    text-align: center; /* Center button on mobile */
-  }
-}
+/* Medium screens */
 @media (max-width: 1080px) {
   .sidebar {
     width: 35vw; /* Adjusted for medium screens */
@@ -177,36 +165,57 @@
   }
 }
 
+/* Mobile: Hide sidebar navigation and show condensed version */
 @media (max-width: 768px) {
   .sidebar {
     position: relative;
     width: 100%;
     height: auto;
-    padding: 40px 25px;
-    /* Removed border-bottom as well if you want */
+    padding: 40px 25px 20px;
     border-bottom: 1px solid var(--lightest-navy);
+    margin-top: 70px; /* Account for fixed navbar */
   }
-  
+
   .profile-name {
     font-size: clamp(28px, 8vw, 32px);
+    text-align: center;
   }
-  
+
+  .profile-title {
+    text-align: center;
+    font-size: var(--fz-lg);
+  }
+
+  .profile-tagline {
+    text-align: center;
+    font-size: var(--fz-md);
+  }
+
+  /* Hide the sidebar navigation on mobile (use navbar instead) */
   .sidebar-nav {
-    display: flex;
-    overflow-x: auto;
-    margin: 30px 0;
+    display: none;
   }
-  
-  .nav-list {
-    display: flex;
-    gap: 30px;
+
+  /* Center social links on mobile */
+  .social-links {
+    justify-content: center;
+    margin: 20px 0;
   }
-  
-  .nav-item {
-    margin-bottom: 0;
+
+  /* Center resume button on mobile */
+  .sidebar-resume {
+    text-align: center;
+    margin-top: 20px;
   }
-  
-  .nav-link:hover {
-    transform: translateY(-3px);
+
+  /* Make social links smaller on mobile */
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-link svg {
+    width: 16px;
+    height: 16px;
   }
 }

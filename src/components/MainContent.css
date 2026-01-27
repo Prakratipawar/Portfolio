@@ -16,6 +16,7 @@
 section {
   scroll-margin-top: 30px; /* Adjust as needed */
 }
+
 @media (max-width: 1080px) {
   .main-content {
     margin-left: 35vw;
@@ -31,9 +32,14 @@ section {
   .main-content {
     margin-left: 0;
     width: 100%;
+    padding-top: var(--nav-scroll-height); /* Add space for fixed navbar */
   }
   
   .content-container {
-    padding: 30px 25px;
+    padding: 30px 25px 80px; /* Added bottom padding for mobile */
+  }
+
+  section {
+    scroll-margin-top: 80px; /* More margin for mobile */
   }
 }

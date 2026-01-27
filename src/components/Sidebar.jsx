@@ -2,14 +2,6 @@ import React from 'react';
 import './Sidebar.css';
 
 const Sidebar = () => {
-  const navLinks = [
-    { name: 'About', href: '#about' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Education', href: '#education' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Skills', href: '#skills' },
-  ];
-
   return (
     <aside className="sidebar">
       <div className="sidebar-container">
@@ -20,12 +12,14 @@ const Sidebar = () => {
             Building AI-powered backend systems and clean, user-focused web applications
           </p>
         </div>
+        
+        {/* Navigation removed on mobile (handled by navbar) */}
         <nav className="sidebar-nav">
           <ul className="nav-list">
-            {navLinks.map((link) => (
-              <li key={link.name} className="nav-item">
-                <a href={link.href} className="nav-link">
-                  <span className="nav-text">{link.name}</span>
+            {['About', 'Experience', 'Education', 'Projects', 'Skills'].map((item) => (
+              <li key={item} className="nav-item">
+                <a href={`#${item.toLowerCase()}`} className="nav-link">
+                  <span className="nav-text">{item}</span>
                 </a>
               </li>
             ))}
